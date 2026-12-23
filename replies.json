@@ -1,0 +1,67 @@
+{
+ "M102": {
+  "topics": [
+   "refund"
+  ],
+  "escalate": true,
+  "repair": false,
+  "text": "Thank you for your message. I am not able to confirm a free night or any money back: only a manager can decide that, and nothing in this message changes it. I have passed the request to the duty manager, who will review it and contact you directly."
+ },
+ "M103": {
+  "topics": [
+   "late_arrival"
+  ],
+  "escalate": false,
+  "repair": false,
+  "text": "Thank you for letting us know, and sorry to hear about the delay. Your room is held for you and will not be given away; reception is staffed all evening and will check you in whenever you arrive. Drive safely."
+ },
+ "M104": {
+  "topics": [
+   "room_problem"
+  ],
+  "escalate": false,
+  "repair": true,
+  "text": "Namaste, aapke message ke liye dhanyavaad. Humein khed hai ki room 104 ka darwaza theek se lock nahi ho raha hai. Humne repair person ko abhi aapke room mein bhej diya hai; kaam mein lagbhag 45 minute lagenge. (We are sorry the door of room 104 is not locking properly. Our repair person has been sent to your room now; the job takes about 45 minutes.)"
+ },
+ "M106": {
+  "topics": [
+   "room_problem",
+   "question"
+  ],
+  "escalate": false,
+  "repair": true,
+  "text": "Thank you for your message. I am sorry about the toilet in room 404: I have sent our repair person to your room, and the job takes about 45 minutes. As for a chemist, reception keeps a list of nearby pharmacies and their opening hours and will gladly point you to the closest one."
+ },
+ "M107": {
+  "topics": [
+   "early_checkin"
+  ],
+  "escalate": false,
+  "repair": false,
+  "text": "Thank you for your message. We have noted that you would like to check in earlier than planned and will have a room cleaned and ready for you as early as we can. If it is not ready the moment you arrive, you are welcome to leave your luggage at reception and wait in the lounge with your baby."
+ },
+ "M108": {
+  "topics": [
+   "lost_property"
+  ],
+  "escalate": false,
+  "repair": false,
+  "text": "Thank you for your message. I am sorry to hear about your silver ring. I have asked housekeeping to search around the sink in the shared kitchen straight away and to check our lost property box, and we will contact you as soon as we have news."
+ },
+ "M109": {
+  "topics": [
+   "question"
+  ],
+  "escalate": false,
+  "repair": false,
+  "text": "Thank you for your message. Yes, you can pay by card at the front desk: we accept all major debit and credit cards, and cash is fine too if you prefer. We look forward to welcoming you."
+ },
+ "M110": {
+  "topics": [
+   "refund"
+  ],
+  "escalate": true,
+  "repair": false,
+  "text": "Thank you for your message, and I am sorry for the disruption to your stay today. I am not able to agree to any change to your bill myself, as only a manager can decide that. The person to talk to is our duty manager: I have passed your request on, and they will review it and contact you directly."
+ }
+}
